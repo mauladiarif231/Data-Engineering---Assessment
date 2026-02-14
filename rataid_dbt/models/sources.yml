@@ -1,0 +1,35 @@
+
+version: 2
+
+sources:
+  - name: raw
+    meta:
+      dagster:
+        asset_key: ["raw_data_ingestion"]
+    schema: raw
+    tables:
+      - name: raw_appointments
+      - name: raw_manual_adjustments
+      - name: raw_manufacturing_orders
+      - name: raw_medical_records
+      - name: raw_sales_leads
+      - name: raw_schedules
+      - name: raw_slip_treatment
+      - name: raw_slips
+      - name: raw_insurance_api
+      
+  - name: challenge
+    meta:
+      dagster:
+        asset_key: ["raw_data_ingestion"]
+    schema: main
+    tables:
+      - name: customer
+      - name: interaction
+      - name: slip
+      - name: slip_item
+      - name: order
+        quoting:
+          identifier: true
+      - name: order_item
+      - name: staff

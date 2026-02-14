@@ -1,0 +1,8 @@
+
+rataid_dbt:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: '../rataid.duckdb'
+      threads: 4

@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# DuckDB database (generated at runtime)
+rataid.duckdb
+rataid.duckdb.wal
+
+# Dagster runtime
+dagster_home/
+.tmp_dagster_home_*/
+
+# dbt build artifacts
+rataid_dbt/target/
+rataid_dbt/logs/
+rataid_dbt/.user.yml
+rataid_dbt/dbt_packages/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+*.log
+
+# Virtual environment
+venv/
+.venv/
+env/

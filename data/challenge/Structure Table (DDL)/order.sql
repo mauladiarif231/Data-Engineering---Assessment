@@ -1,0 +1,60 @@
+-- public."order" definition
+
+-- Drop table
+
+-- DROP TABLE public."order";
+
+CREATE TABLE public."order" (
+	id varchar(50) NOT NULL,
+	created_by varchar(50) NULL,
+	created_at timestamp(3) DEFAULT CURRENT_TIMESTAMP NOT NULL,
+	updated_at timestamp(3) DEFAULT CURRENT_TIMESTAMP NOT NULL,
+	interaction_id varchar(50) NULL,
+	upselling_person_id varchar(50) NULL,
+	unit_id varchar(50) NULL,
+	customer_id varchar(50) NULL,
+	customer_name varchar(150) NOT NULL,
+	customer_phone varchar(16) NOT NULL,
+	customer_email varchar(150) NULL,
+	customer_notes text NULL,
+	customer_address_id varchar(50) NULL,
+	order_date date DEFAULT CURRENT_TIMESTAMP NOT NULL,
+	"ref" varchar(8) DEFAULT ref(8) NOT NULL,
+	notes text NULL,
+	item_count int2 DEFAULT 0 NOT NULL,
+	item_quantity int2 DEFAULT 0 NOT NULL,
+	subtotal_cost int4 DEFAULT 0 NOT NULL,
+	subtotal_price int4 DEFAULT 0 NOT NULL,
+	subtotal_discount int4 DEFAULT 0 NOT NULL,
+	subtotal int4 DEFAULT 0 NOT NULL,
+	admin_fee int4 DEFAULT 0 NOT NULL,
+	discount int4 DEFAULT 0 NOT NULL,
+	total int4 DEFAULT 0 NOT NULL,
+	total_payment int4 DEFAULT 0 NOT NULL,
+	payment_count int4 DEFAULT 0 NOT NULL,
+	suborder_count int4 DEFAULT 0 NOT NULL,
+	status public.order_status DEFAULT 'DRAFT'::order_status NOT NULL,
+	payment_type public.order_payment_type DEFAULT 'UPFRONT'::order_payment_type NOT NULL,
+	old_id int4 NULL,
+	invoice_header_id varchar(50) NULL,
+	invoice_signature_id varchar(50) NULL,
+	final_subtotal int4 DEFAULT 0 NOT NULL,
+	internal_voucher_discount int4 DEFAULT 0 NOT NULL,
+	voucher_discount int4 DEFAULT 0 NOT NULL,
+	subtotal_internal_voucher_discount int4 DEFAULT 0 NOT NULL,
+	subtotal_voucher_discount int4 DEFAULT 0 NOT NULL,
+	customer_voucher_ids jsonb DEFAULT '[]'::jsonb NOT NULL,
+	payment_method_id varchar(50) NULL,
+	aligner_upsell_id varchar(50) NULL,
+	aligner_new_consultation_id varchar(50) NULL,
+	old_be_id int4 NULL,
+	partner_id varchar(50) NULL,
+	slip_id varchar(50) NULL,
+	payment_scheme int2 DEFAULT 1 NOT NULL,
+	is_upgrade bool NULL,
+	customer_prorated_voucher_ids jsonb DEFAULT '[]'::jsonb NOT NULL,
+	CONSTRAINT order_pkey PRIMARY KEY (id),
+	CONSTRAINT order_payment_method_id_fkey FOREIGN KEY (payment_method_id) REFERENCES public.payment_method(id) ON DELETE SET NULL ON UPDATE CASCADE
+);
+CREATE UNIQUE INDEX order_old_be_id_key ON public."order" USING btree (old_be_id);
+CREATE UNIQUE INDEX order_ref_key ON public."order" USING btree (ref);

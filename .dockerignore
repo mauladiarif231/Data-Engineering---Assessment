@@ -1,0 +1,13 @@
+# Don't send these to Docker build context
+dagster_home/
+.tmp_dagster_home_*/
+rataid_dbt/target/
+rataid_dbt/logs/
+__pycache__/
+*.pyc
+rataid.duckdb
+rataid.duckdb.wal
+.git/
+.gitignore
+README.md
+docs/

@@ -1,0 +1,3 @@
+INSERT INTO public.staff (id,created_at,updated_at,avatar_asset_id,user_id,"name",academic_title,academic_degree,notes,"group",birthdate,gender,medical_address_id,ss_practitioner_id,resident_id_no) VALUES
+	 ('clth76djze3qjlq092b1m6m9o','2024-03-07 12:21:53.567','2024-03-07 12:21:53.567',NULL,'clth76dhs01w2cd08snitpijb','dhina aksana','',NULL,NULL,'NURSE'::public.staff_group,'1990-01-01','MALE'::public.staff_gender,'clth76djte3qglq09cac32esb',NULL,NULL),
+	 ('cm83dfx3f0004q5vqms2d2s06','2025-03-10 18:04:05.067','2025-03-10 18:36:24.915',NULL,'cm83derms000013qtgpqgvbg4','Test Schedule Doctor [Vian]','drg.',NULL,NULL,'DOCTOR'::public.staff_group,'2025-03-11','MALE'::public.staff_gender,'cm83dfx3a0002q5vqpd0rwc35',NULL,NULL);

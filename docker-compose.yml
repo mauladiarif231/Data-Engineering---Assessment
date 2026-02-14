@@ -1,0 +1,53 @@
+
+
+
+services:
+  # Dagster for Orchestration
+  dagster_webserver:
+    build: .
+    container_name: rataid_dagster
+    restart: always
+    ports:
+      - "3000:3000"
+    environment:
+      - RATAID_DB_PATH=/app/rataid.duckdb
+      - DAGSTER_HOME=/app/dagster_home
+    volumes:
+      - ./:/app
+      - ./dagster_home:/app/dagster_home
+      - /app/rataid_dbt/target
+      - /app/rataid_dbt/dbt_packages
+    command: dagster dev -h 0.0.0.0 -p 3000 -m src.definitions
+
+  # Streamlit for Dashboard
+  streamlit_app:
+    build: .
+    container_name: rataid_dashboard
+    restart: always
+    ports:
+      - "8501:8501"
+    environment:
+      - RATAID_DB_PATH=/app/rataid.duckdb
+    volumes:
+      - ./:/app
+    depends_on:
+      - dagster_webserver
+    command: streamlit run src/dashboard.py
+
+  # dbt Docs
+  dbt_docs:
+    build: .
+    container_name: rataid_dbt_docs
+    restart: always
+    ports:
+      - "8080:8080"
+    environment:
+      - RATAID_DB_PATH=/app/rataid.duckdb
+    volumes:
+      - ./:/app
+      - /app/rataid_dbt/target
+      - /app/rataid_dbt/dbt_packages
+    working_dir: /app/rataid_dbt
+    depends_on:
+      - dagster_webserver
+    command: /bin/bash -c "dbt docs generate --profiles-dir . && dbt docs serve --profiles-dir . --port 8080 --host 0.0.0.0"

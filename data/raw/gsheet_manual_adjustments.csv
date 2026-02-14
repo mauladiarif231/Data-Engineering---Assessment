@@ -1,0 +1,101 @@
+adjustment_id,type,target_table,old_value,new_value,updated_at
+1,Backdate Fix,unknown,100000,SKUC,2024-08-18
+2,SKU Correction,appointment,note,,2024-07-13
+3,Invalid,appointment,SKUA,150000,2024-07-22
+4,SKU Correction,manufacturing,100000,SKUC,2024-07-08
+5,Backdate Fix,sales,SKUA,,2024-07-08
+6,SKU Correction,sales,SKUA,150000,2024-08-22
+7,Invalid,sales,,SKUC,2024-07-22
+8,Override Cost,appointment,,SKUC,2024-07-24
+9,SKU Correction,appointment,100000,,2024-08-14
+10,SKU Correction,sales,200000,SKUC,2024-07-02
+11,Backdate Fix,appointment,,250000,2024-08-16
+12,Override Cost,unknown,200000,,2024-08-09
+13,Backdate Fix,sales,note,,2024-08-19
+14,SKU Correction,medical_record,200000,SKUC,2024-08-28
+15,SKU Correction,manufacturing,SKUA,SKUC,2024-08-04
+16,SKU Correction,sales,200000,250000,2024-07-24
+17,Override Cost,medical_record,200000,corrected,2024-08-08
+18,Invalid,medical_record,SKUA,,2024-08-06
+19,Invalid,medical_record,200000,SKUC,2024-08-11
+20,Invalid,manufacturing,100000,150000,2024-07-31
+21,SKU Correction,manufacturing,,corrected,2024-07-11
+22,SKU Correction,medical_record,100000,150000,2024-08-11
+23,SKU Correction,sales,200000,SKUC,2024-08-29
+24,SKU Correction,manufacturing,100000,150000,2024-07-25
+25,Invalid,appointment,note,SKUC,2024-07-19
+26,Backdate Fix,appointment,note,corrected,2024-08-26
+27,Invalid,appointment,200000,,2024-07-20
+28,Backdate Fix,manufacturing,note,corrected,2024-07-14
+29,SKU Correction,unknown,note,corrected,2024-08-21
+30,Override Cost,manufacturing,100000,250000,2024-08-19
+31,Override Cost,manufacturing,note,150000,2024-08-20
+32,Invalid,manufacturing,200000,corrected,2024-07-11
+33,Override Cost,manufacturing,200000,250000,2024-08-10
+34,SKU Correction,sales,SKUA,,2024-08-11
+35,SKU Correction,medical_record,,corrected,2024-08-06
+36,Override Cost,manufacturing,SKUA,250000,2024-08-09
+37,SKU Correction,appointment,200000,,2024-08-11
+38,Invalid,appointment,SKUA,150000,2024-08-26
+39,Override Cost,medical_record,note,150000,2024-07-05
+40,Invalid,appointment,note,250000,2024-08-18
+41,Override Cost,manufacturing,,corrected,2024-08-08
+42,SKU Correction,appointment,SKUA,SKUC,2024-08-04
+43,SKU Correction,sales,100000,150000,2024-08-13
+44,Override Cost,medical_record,note,SKUC,2024-07-28
+45,Invalid,unknown,,150000,2024-07-07
+46,Backdate Fix,medical_record,100000,150000,2024-07-15
+47,SKU Correction,appointment,100000,250000,2024-08-28
+48,Invalid,unknown,,250000,2024-07-27
+49,Backdate Fix,manufacturing,,250000,2024-08-27
+50,Backdate Fix,medical_record,,SKUC,2024-07-11
+51,SKU Correction,unknown,SKUA,corrected,2024-08-10
+52,Backdate Fix,sales,100000,corrected,2024-07-01
+53,Invalid,sales,200000,,2024-08-13
+54,SKU Correction,sales,200000,,2024-08-13
+55,SKU Correction,appointment,note,SKUC,2024-07-19
+56,SKU Correction,manufacturing,SKUA,SKUC,2024-08-09
+57,Override Cost,sales,SKUA,SKUC,2024-08-15
+58,SKU Correction,appointment,SKUA,,2024-08-04
+59,Override Cost,sales,note,,2024-07-17
+60,Backdate Fix,unknown,,SKUC,2024-07-14
+61,Override Cost,manufacturing,,150000,2024-08-13
+62,Override Cost,appointment,100000,,2024-08-14
+63,Override Cost,unknown,100000,SKUC,2024-07-16
+64,SKU Correction,appointment,SKUA,corrected,2024-07-29
+65,Override Cost,unknown,100000,SKUC,2024-07-26
+66,Override Cost,sales,SKUA,250000,2024-07-16
+67,Invalid,medical_record,100000,150000,2024-07-13
+68,Override Cost,unknown,note,SKUC,2024-08-09
+69,SKU Correction,medical_record,note,SKUC,2024-08-04
+70,Backdate Fix,unknown,SKUA,SKUC,2024-08-24
+71,Backdate Fix,unknown,note,,2024-08-08
+72,SKU Correction,appointment,200000,SKUC,2024-07-28
+73,Invalid,sales,SKUA,250000,2024-08-03
+74,Override Cost,manufacturing,,corrected,2024-07-14
+75,Backdate Fix,appointment,SKUA,,2024-08-21
+76,Invalid,medical_record,note,SKUC,2024-07-19
+77,Override Cost,manufacturing,100000,250000,2024-08-12
+78,SKU Correction,appointment,200000,,2024-08-08
+79,Override Cost,sales,200000,250000,2024-08-09
+80,SKU Correction,appointment,note,SKUC,2024-07-23
+81,Backdate Fix,manufacturing,,,2024-07-24
+82,Override Cost,medical_record,100000,SKUC,2024-07-24
+83,SKU Correction,medical_record,100000,,2024-08-28
+84,SKU Correction,unknown,SKUA,150000,2024-07-11
+85,Override Cost,appointment,SKUA,150000,2024-08-23
+86,Backdate Fix,medical_record,note,SKUC,2024-07-19
+87,Override Cost,appointment,,250000,2024-07-21
+88,Invalid,medical_record,100000,,2024-08-27
+89,Backdate Fix,unknown,200000,corrected,2024-07-07
+90,Override Cost,sales,100000,,2024-08-19
+91,Override Cost,manufacturing,200000,,2024-07-15
+92,Backdate Fix,unknown,200000,,2024-07-07
+93,Override Cost,medical_record,100000,250000,2024-07-15
+94,Backdate Fix,appointment,100000,250000,2024-08-05
+95,Backdate Fix,medical_record,200000,,2024-08-06
+96,SKU Correction,manufacturing,note,corrected,2024-08-21
+97,Override Cost,appointment,note,SKUC,2024-07-03
+98,Override Cost,appointment,SKUA,150000,2024-07-15
+99,Invalid,sales,,250000,2024-07-12
+100,SKU Correction,unknown,100000,corrected,2024-08-17
